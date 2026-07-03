@@ -1,0 +1,42 @@
+[
+  {
+    "id": "e1",
+    "title": "Aditi Rao - Technical Round 2",
+    "start": "2026-07-05T11:00:00",
+    "end": "2026-07-05T12:00:00",
+    "type": "interview",
+    "candidateId": "c1"
+  },
+  {
+    "id": "e2",
+    "title": "Sneha Iyer - Screening Call",
+    "start": "2026-07-03T10:00:00",
+    "end": "2026-07-03T10:30:00",
+    "type": "interview",
+    "candidateId": "c3"
+  },
+  {
+    "id": "e3",
+    "title": "Offer expiry - Vivaan Kapoor",
+    "start": "2026-07-06T00:00:00",
+    "end": "2026-07-06T23:59:00",
+    "type": "deadline",
+    "candidateId": "c2"
+  },
+  {
+    "id": "e4",
+    "title": "Kabir Malhotra - Onboarding Day",
+    "start": "2026-04-15T09:30:00",
+    "end": "2026-04-15T11:00:00",
+    "type": "onboarding",
+    "candidateId": "c4"
+  },
+  {
+    "id": "e5",
+    "title": "Weekly Hiring Sync",
+    "start": "2026-07-07T16:00:00",
+    "end": "2026-07-07T17:00:00",
+    "type": "meeting",
+    "candidateId": null
+  }
+]

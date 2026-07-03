@@ -1,0 +1,35 @@
+[
+  {
+    "id": "o1",
+    "candidateId": "c2",
+    "jobId": "j2",
+    "designation": "Senior Product Designer",
+    "ctc": "₹24,00,000",
+    "joiningDate": "2026-08-01",
+    "status": "Sent",
+    "issuedOn": "2026-06-22",
+    "expiresOn": "2026-07-06"
+  },
+  {
+    "id": "o2",
+    "candidateId": "c4",
+    "jobId": "j5",
+    "designation": "Backend Engineer",
+    "ctc": "₹19,50,000",
+    "joiningDate": "2026-04-15",
+    "status": "Accepted",
+    "issuedOn": "2026-04-02",
+    "expiresOn": "2026-04-16"
+  },
+  {
+    "id": "o3",
+    "candidateId": "c1",
+    "jobId": "j1",
+    "designation": "Senior Frontend Engineer",
+    "ctc": "₹28,00,000",
+    "joiningDate": "2026-08-10",
+    "status": "Draft",
+    "issuedOn": null,
+    "expiresOn": null
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "res1",
+    "candidateId": "c1",
+    "fileName": "Aditi_Rao_Resume.pdf",
+    "fileType": "PDF",
+    "uploadedOn": "2026-06-01",
+    "status": "Verified"
+  },
+  {
+    "id": "res2",
+    "candidateId": "c2",
+    "fileName": "Vivaan_Kapoor_Resume.pdf",
+    "fileType": "PDF",
+    "uploadedOn": "2026-05-29",
+    "status": "Verified"
+  },
+  {
+    "id": "res3",
+    "candidateId": "c3",
+    "fileName": "Sneha_Iyer_Resume.pdf",
+    "fileType": "DOCX",
+    "uploadedOn": "2026-06-10",
+    "status": "Pending Review"
+  },
+  {
+    "id": "res4",
+    "candidateId": "c4",
+    "fileName": "Kabir_Malhotra_Resume.pdf",
+    "fileType": "PDF",
+    "uploadedOn": "2026-03-20",
+    "status": "Verified"
+  },
+  {
+    "id": "res5",
+    "candidateId": "c5",
+    "fileName": "Meera_Joshi_Resume.pdf",
+    "fileType": "PDF",
+    "uploadedOn": "2026-06-15",
+    "status": "Uploaded"
+  }
+]

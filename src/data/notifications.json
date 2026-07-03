@@ -1,0 +1,42 @@
+[
+  {
+    "id": "n1",
+    "title": "Interview scheduled",
+    "message": "Technical Round 2 with Aditi Rao is scheduled for Jul 5, 11:00 AM.",
+    "type": "interview",
+    "read": false,
+    "createdAt": "2026-06-30T09:20:00+05:30"
+  },
+  {
+    "id": "n2",
+    "title": "Offer accepted",
+    "message": "Kabir Malhotra accepted the offer for Backend Engineer.",
+    "type": "offer",
+    "read": false,
+    "createdAt": "2026-06-29T17:45:00+05:30"
+  },
+  {
+    "id": "n3",
+    "title": "New application received",
+    "message": "Meera Joshi applied for HR Generalist.",
+    "type": "application",
+    "read": true,
+    "createdAt": "2026-06-16T12:05:00+05:30"
+  },
+  {
+    "id": "n4",
+    "title": "Job on hold",
+    "message": "HR Generalist requisition was put on hold by Finance.",
+    "type": "job",
+    "read": true,
+    "createdAt": "2026-06-12T14:30:00+05:30"
+  },
+  {
+    "id": "n5",
+    "title": "Offer expiring soon",
+    "message": "Offer for Vivaan Kapoor expires on Jul 6.",
+    "type": "offer",
+    "read": false,
+    "createdAt": "2026-06-30T08:00:00+05:30"
+  }
+]

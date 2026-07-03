@@ -1,0 +1,120 @@
+[
+  {
+    "id": "c1",
+    "name": "Aditi Rao",
+    "email": "aditi.rao@example.com",
+    "phone": "+91 90040 11122",
+    "location": "Mumbai, IN",
+    "avatar": "https://i.pravatar.cc/150?img=5",
+    "currentTitle": "Frontend Developer",
+    "currentCompany": "Nimbus Labs",
+    "experience": "5 yrs",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Redux"
+    ],
+    "resumeUrl": "aditi_rao_resume.pdf",
+    "source": "LinkedIn",
+    "appliedFor": "j1",
+    "status": "Interviewing",
+    "rating": 4,
+    "addedOn": "2026-06-01",
+    "education": "B.Tech in Computer Science \u2014 Mumbai University (2019)"
+  },
+  {
+    "id": "c2",
+    "name": "Vivaan Kapoor",
+    "email": "vivaan.kapoor@example.com",
+    "phone": "+91 90040 22334",
+    "location": "Bengaluru, IN",
+    "avatar": "https://i.pravatar.cc/150?img=33",
+    "currentTitle": "Senior Product Designer",
+    "currentCompany": "Studio Loop",
+    "experience": "6 yrs",
+    "skills": [
+      "Figma",
+      "Design Systems",
+      "User Research"
+    ],
+    "resumeUrl": "vivaan_kapoor_resume.pdf",
+    "source": "Referral",
+    "appliedFor": "j2",
+    "status": "Offer Extended",
+    "rating": 5,
+    "addedOn": "2026-05-28",
+    "education": "B.Des in Communication Design \u2014 NID Ahmedabad (2018)"
+  },
+  {
+    "id": "c3",
+    "name": "Sneha Iyer",
+    "email": "sneha.iyer@example.com",
+    "phone": "+91 90040 33445",
+    "location": "Chennai, IN",
+    "avatar": "https://i.pravatar.cc/150?img=9",
+    "currentTitle": "DevOps Engineer",
+    "currentCompany": "CloudNine Systems",
+    "experience": "4 yrs",
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD"
+    ],
+    "resumeUrl": "sneha_iyer_resume.pdf",
+    "source": "Job Board",
+    "appliedFor": "j3",
+    "status": "Screening",
+    "rating": 3,
+    "addedOn": "2026-06-10",
+    "education": "B.E in Information Technology \u2014 Anna University (2020)"
+  },
+  {
+    "id": "c4",
+    "name": "Kabir Malhotra",
+    "email": "kabir.malhotra@example.com",
+    "phone": "+91 90040 44556",
+    "location": "Pune, IN",
+    "avatar": "https://i.pravatar.cc/150?img=51",
+    "currentTitle": "Backend Engineer",
+    "currentCompany": "Fintrack",
+    "experience": "3 yrs",
+    "skills": [
+      "Node.js",
+      "PostgreSQL",
+      "Express",
+      "Docker"
+    ],
+    "resumeUrl": "kabir_malhotra_resume.pdf",
+    "source": "Company Website",
+    "appliedFor": "j5",
+    "status": "Hired",
+    "rating": 5,
+    "addedOn": "2026-03-20",
+    "education": "B.Tech in Computer Engineering \u2014 Pune Institute of Technology (2021)"
+  },
+  {
+    "id": "c5",
+    "name": "Meera Joshi",
+    "email": "meera.joshi@example.com",
+    "phone": "+91 90040 55667",
+    "location": "Mumbai, IN",
+    "avatar": "https://i.pravatar.cc/150?img=26",
+    "currentTitle": "HR Executive",
+    "currentCompany": "PeopleFirst Consulting",
+    "experience": "2 yrs",
+    "skills": [
+      "HRMS",
+      "Onboarding",
+      "Employee Relations"
+    ],
+    "resumeUrl": "meera_joshi_resume.pdf",
+    "source": "LinkedIn",
+    "appliedFor": "j4",
+    "status": "New",
+    "rating": 0,
+    "addedOn": "2026-06-15",
+    "education": "MBA in Human Resources \u2014 NMIMS Mumbai (2022)"
+  }
+]

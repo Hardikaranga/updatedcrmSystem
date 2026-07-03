@@ -1,0 +1,35 @@
+[
+  {
+    "id": "r1",
+    "name": "Rohit Verma",
+    "email": "recruiter@hirely.com",
+    "avatar": "https://i.pravatar.cc/150?img=12",
+    "title": "Senior Technical Recruiter",
+    "department": "Engineering",
+    "openJobs": 4,
+    "placementsThisYear": 18,
+    "status": "Active"
+  },
+  {
+    "id": "r2",
+    "name": "Priya Nair",
+    "email": "hr@hirely.com",
+    "avatar": "https://i.pravatar.cc/150?img=32",
+    "title": "HR Business Partner",
+    "department": "Human Resources",
+    "openJobs": 2,
+    "placementsThisYear": 11,
+    "status": "Active"
+  },
+  {
+    "id": "r3",
+    "name": "Karan Mehta",
+    "email": "karan.mehta@hirely.com",
+    "avatar": "https://i.pravatar.cc/150?img=15",
+    "title": "Recruiter, Design & Product",
+    "department": "Product",
+    "openJobs": 3,
+    "placementsThisYear": 9,
+    "status": "On Leave"
+  }
+]

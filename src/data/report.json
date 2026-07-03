@@ -1,0 +1,52 @@
+[
+  {
+    "id": "rep1",
+    "reportName": "Monthly Hiring Report",
+    "generatedBy": "Rohit Verma",
+    "generatedOn": "2026-07-01",
+    "totalCandidates": 120,
+    "totalHires": 18,
+    "openPositions": 12,
+    "status": "Completed"
+  },
+  {
+    "id": "rep2",
+    "reportName": "Interview Performance",
+    "generatedBy": "Priya Nair",
+    "generatedOn": "2026-07-03",
+    "totalCandidates": 75,
+    "totalHires": 10,
+    "openPositions": 8,
+    "status": "Completed"
+  },
+  {
+    "id": "rep3",
+    "reportName": "Offer Acceptance Report",
+    "generatedBy": "Karan Mehta",
+    "generatedOn": "2026-07-05",
+    "totalCandidates": 40,
+    "totalHires": 7,
+    "openPositions": 5,
+    "status": "Pending"
+  },
+  {
+    "id": "rep4",
+    "reportName": "Recruitment Pipeline Report",
+    "generatedBy": "Rohit Verma",
+    "generatedOn": "2026-07-08",
+    "totalCandidates": 95,
+    "totalHires": 14,
+    "openPositions": 10,
+    "status": "Completed"
+  },
+  {
+    "id": "rep5",
+    "reportName": "Quarterly Recruitment Summary",
+    "generatedBy": "Priya Nair",
+    "generatedOn": "2026-07-10",
+    "totalCandidates": 250,
+    "totalHires": 35,
+    "openPositions": 20,
+    "status": "Completed"
+  }
+]

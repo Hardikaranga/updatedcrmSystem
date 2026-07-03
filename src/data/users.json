@@ -1,0 +1,35 @@
+[
+  {
+    "id": "u1",
+    "name": "Ananya Sharma",
+    "email": "admin@hirely.com",
+    "password": "Admin@123",
+    "role": "Admin",
+    "avatar": "https://i.pravatar.cc/150?img=47",
+    "title": "Head of Talent Acquisition",
+    "phone": "+91 98200 11223",
+    "department": "People Ops"
+  },
+  {
+    "id": "u2",
+    "name": "Rohit Verma",
+    "email": "recruiter@hirely.com",
+    "password": "Recruiter@123",
+    "role": "Recruiter",
+    "avatar": "https://i.pravatar.cc/150?img=12",
+    "title": "Senior Technical Recruiter",
+    "phone": "+91 98200 33445",
+    "department": "Talent Acquisition"
+  },
+  {
+    "id": "u3",
+    "name": "Priya Nair",
+    "email": "hr@hirely.com",
+    "password": "Hr@12345",
+    "role": "HR",
+    "avatar": "https://i.pravatar.cc/150?img=32",
+    "title": "HR Business Partner",
+    "phone": "+91 98200 55667",
+    "department": "Human Resources"
+  }
+]

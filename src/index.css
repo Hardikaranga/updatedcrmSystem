@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+
+body {
+  @apply bg-surface text-ink antialiased dark:bg-slate-950 dark:text-slate-100;
+  font-feature-settings: "cv11", "ss01";
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+* { scrollbar-width: thin; scrollbar-color: #C4B5FD transparent; }
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-thumb { background-color: #DDD6FE; border-radius: 8px; }
+*::-webkit-scrollbar-thumb:hover { background-color: #C4B5FD; }
+
+.dark *::-webkit-scrollbar-thumb { background-color: #3f3f46; }
+.dark *::-webkit-scrollbar-thumb:hover { background-color: #52525b; }
+.dark * { scrollbar-color: #3f3f46 transparent; }
+
+.fc { font-family: inherit; }
+.fc .fc-toolbar-title { font-size: 1.05rem; font-weight: 700; color: #111827; }
+.fc-theme-standard td, .fc-theme-standard th { border-color: #E5E7EB; }
+.fc-daygrid-event { border-radius: 6px; border: none; padding: 1px 4px; font-size: 11px; }
+.fc .fc-button-primary { background-color: #6D28D9; border-color: #6D28D9; }
+.fc .fc-button-primary:hover { background-color: #5B21B6; border-color: #5B21B6; }
+.fc .fc-button-primary:disabled { background-color: #C4B5FD; border-color: #C4B5FD; }
+.fc .fc-button-primary:not(:disabled).fc-button-active,
+.fc .fc-button-primary:not(:disabled):active { background-color: #4C1D95; border-color: #4C1D95; }
+.fc-daygrid-day.fc-day-today, .fc-timegrid-col.fc-day-today { background: #F5F3FF !important; }
+
+.dark .fc-theme-standard td, .dark .fc-theme-standard th { border-color: #27272a; }
+.dark .fc .fc-toolbar-title { color: #f4f4f5; }
+.dark .fc-daygrid-day.fc-day-today, .dark .fc-timegrid-col.fc-day-today { background: rgba(109,40,217,0.15) !important; }
+.dark .fc, .dark .fc-list-day-cushion { color: #e4e4e7; background-color: transparent; }
+.dark .fc-scrollgrid { border-color: #27272a; }
+.dark .fc-daygrid-day-number, .dark .fc-col-header-cell-cushion { color: #e4e4e7; }

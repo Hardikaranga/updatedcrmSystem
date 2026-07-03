@@ -1,0 +1,72 @@
+[
+  {
+    "id": "on1",
+    "candidateId": "c2",
+    "jobId": "j2",
+    "employeeId": "EMP101",
+    "joiningDate": "2026-08-01",
+    "manager": "Anita Sharma",
+    "department": "Design",
+    "workLocation": "Bengaluru, IN",
+    "documentsVerified": true,
+    "laptopIssued": false,
+    "orientationCompleted": false,
+    "status": "In Progress"
+  },
+  {
+    "id": "on2",
+    "candidateId": "c4",
+    "jobId": "j5",
+    "employeeId": "EMP102",
+    "joiningDate": "2026-04-15",
+    "manager": "Rahul Verma",
+    "department": "Engineering",
+    "workLocation": "Pune, IN",
+    "documentsVerified": true,
+    "laptopIssued": true,
+    "orientationCompleted": true,
+    "status": "Completed"
+  },
+  {
+    "id": "on3",
+    "candidateId": "c1",
+    "jobId": "j1",
+    "employeeId": "EMP103",
+    "joiningDate": "2026-08-10",
+    "manager": "Vikram Patel",
+    "department": "Engineering",
+    "workLocation": "Mumbai, IN",
+    "documentsVerified": false,
+    "laptopIssued": false,
+    "orientationCompleted": false,
+    "status": "Pending"
+  },
+  {
+    "id": "on4",
+    "candidateId": "c3",
+    "jobId": "j3",
+    "employeeId": "EMP104",
+    "joiningDate": "2026-08-18",
+    "manager": "Sneha Gupta",
+    "department": "Engineering",
+    "workLocation": "Remote",
+    "documentsVerified": true,
+    "laptopIssued": true,
+    "orientationCompleted": false,
+    "status": "In Progress"
+  },
+  {
+    "id": "on5",
+    "candidateId": "c5",
+    "jobId": "j4",
+    "employeeId": "EMP105",
+    "joiningDate": "2026-09-01",
+    "manager": "Priya Nair",
+    "department": "Human Resources",
+    "workLocation": "Mumbai, IN",
+    "documentsVerified": false,
+    "laptopIssued": false,
+    "orientationCompleted": false,
+    "status": "Pending"
+  }
+]

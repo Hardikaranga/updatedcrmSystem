@@ -1,0 +1,41 @@
+[
+  {
+    "id": "i1",
+    "candidateId": "c1",
+    "jobId": "j1",
+    "round": "Technical Round 2",
+    "type": "Video Call",
+    "interviewers": ["Rohit Verma", "Ananya Sharma"],
+    "date": "2026-07-05",
+    "time": "11:00",
+    "duration": 60,
+    "status": "Scheduled",
+    "meetingLink": "https://meet.hirely.com/aditi-rao-tech2"
+  },
+  {
+    "id": "i2",
+    "candidateId": "c2",
+    "jobId": "j2",
+    "round": "Design Portfolio Review",
+    "type": "In-person",
+    "interviewers": ["Karan Mehta"],
+    "date": "2026-06-28",
+    "time": "15:30",
+    "duration": 45,
+    "status": "Completed",
+    "meetingLink": null
+  },
+  {
+    "id": "i3",
+    "candidateId": "c3",
+    "jobId": "j3",
+    "round": "Screening Call",
+    "type": "Phone Call",
+    "interviewers": ["Rohit Verma"],
+    "date": "2026-07-03",
+    "time": "10:00",
+    "duration": 30,
+    "status": "Scheduled",
+    "meetingLink": null
+  }
+]

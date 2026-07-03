@@ -1,0 +1,47 @@
+[
+  {
+    "id": "p1",
+    "candidateId": "c1",
+    "jobId": "j1",
+    "stage": "Applied",
+    "status": "Active",
+    "updatedOn": "2026-06-02",
+    "recruiterId": "r1"
+  },
+  {
+    "id": "p2",
+    "candidateId": "c2",
+    "jobId": "j2",
+    "stage": "Interview",
+    "status": "Active",
+    "updatedOn": "2026-06-18",
+    "recruiterId": "r3"
+  },
+  {
+    "id": "p3",
+    "candidateId": "c3",
+    "jobId": "j3",
+    "stage": "Screening",
+    "status": "Active",
+    "updatedOn": "2026-06-15",
+    "recruiterId": "r1"
+  },
+  {
+    "id": "p4",
+    "candidateId": "c4",
+    "jobId": "j5",
+    "stage": "Hired",
+    "status": "Completed",
+    "updatedOn": "2026-04-15",
+    "recruiterId": "r1"
+  },
+  {
+    "id": "p5",
+    "candidateId": "c5",
+    "jobId": "j4",
+    "stage": "Offer",
+    "status": "Pending",
+    "updatedOn": "2026-06-20",
+    "recruiterId": "r2"
+  }
+]
